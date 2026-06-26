@@ -1,4 +1,4 @@
-# This is a weird app
+# This was a weird app
 
 This app uses ChatGPT API and your diary to answer questions as if it's you.
 
